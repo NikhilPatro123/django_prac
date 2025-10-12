@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>grid</title>
+    <style>
+        .container{
+            height:600px;
+            border: 2px solid red;
+            display: grid;
+            grid-template-columns: repeat(3,auto);
+            grid-template-rows: auto;
+            gap:20px;
+           
+        }
+        .id{
+            background-color: blue;
+            color: white;
+        }
+        .three{
+            display:grid;
+            grid-column: 3/4;
+            grid-row: 1/3;
+
+        }
+        .four{
+            display:grid;
+            grid-column: 1/3;
+            grid-row: 2/3;
+
+        }
+        .six{
+            display:grid;
+            grid-column: 2/4;
+            grid-row: 3/4;
+
+        }
+        
+        
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="id one">1</div>
+        <div class="id two">2</div>
+        <div class="id three">3</div>
+        <div class="id four">4</div>
+        <div class="id five">5</div>
+        <div class="id six">6</div>
+    </div>
+
+</body>
+</html>
