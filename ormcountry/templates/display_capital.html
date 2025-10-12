@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+    <h1>CAPITAL DATA</h1>
+    <table border="6px">
+        <tr>
+            <th>capital_id</th>
+            <th>capital_Name</th>
+            <th>Country_id</th>
+        </tr>
+        {% for TO in QLCAO %}
+            <tr>
+                <td>{{ TO.capital_id }}</td>
+                <td>{{ TO.name }}</td>
+                <td>{{ TO.country_id }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+    </center>
+    
+</body>
+</html>
